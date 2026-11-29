@@ -1,2 +1,2 @@
-# y-lan-similat-r
+# yilan-similator
 yılan ol ve alanını kap
